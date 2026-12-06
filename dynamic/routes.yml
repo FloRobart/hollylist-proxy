@@ -21,6 +21,13 @@ http:
         - websecure
       service: hollylist-app
 
+    # Presentation site: the same address as the SITE_URL its image is built with
+    hollylist-vitrine:
+      rule: "Host(`decouvrir.hollylist.florobart.fr`)"
+      entryPoints:
+        - websecure
+      service: hollylist-vitrine
+
   services:
     hollylist-api:
       loadBalancer:
@@ -35,6 +42,15 @@ http:
       loadBalancer:
         servers:
           - url: "http://hollylist-app:8080"
+        healthCheck:
+          path: /
+          interval: 10s
+          timeout: 5s
+
+    hollylist-vitrine:
+      loadBalancer:
+        servers:
+          - url: "http://hollylist-vitrine:8080"
         healthCheck:
           path: /
           interval: 10s

@@ -37,8 +37,9 @@ hollylist-proxy/
 |---|---|
 | `hollylist.florobart.fr` | `hollylist-app`, port 8080 |
 | `api.hollylist.florobart.fr` | `hollylist-api`, port 80 |
+| `decouvrir.hollylist.florobart.fr` | `hollylist-vitrine` (site vitrine), port 8080 |
 
-Les deux domaines doivent pointer vers le serveur (enregistrements `A`, et `AAAA` si le serveur a une adresse IPv6) avant le premier démarrage : Let's Encrypt vérifie chaque domaine en HTTP avant de délivrer son certificat.
+Les trois domaines doivent pointer vers le serveur (enregistrements `A`, et `AAAA` si le serveur a une adresse IPv6) avant le premier démarrage : Let's Encrypt vérifie chaque domaine en HTTP avant de délivrer son certificat.
 
 # Mettre en service
 
