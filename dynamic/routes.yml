@@ -21,7 +21,6 @@ http:
         - websecure
       service: hollylist-app
 
-    # Presentation site: the same address as the SITE_URL its image is built with
     hollylist-vitrine:
       rule: "Host(`decouvrir.hollylist.florobart.fr`)"
       entryPoints:
